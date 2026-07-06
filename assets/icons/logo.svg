@@ -1,0 +1,6 @@
+<!-- Simple vector logo placeholder. Replace with your brand SVG. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="[Company Name] logo">
+  <rect width="64" height="64" rx="12" fill="#0166FF"/>
+  <path d="M16 36c6-8 20-8 26 0" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="24" cy="24" r="4" fill="#fff"/>
+</svg>

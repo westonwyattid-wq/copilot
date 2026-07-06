@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[Company Name] — [Tagline] | [Industry]</title>
+  <meta name="description" content="[Business Description] — Premium [Industry] solutions for [Target Audience]. Contact [Company Name] to accelerate growth." />
+  <link rel="canonical" href="https://www.example.com/" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="[Company Name] — [Tagline]" />
+  <meta property="og:description" content="[Business Description]" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.example.com/" />
+  <meta property="og:image" content="assets/images/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <!-- Schema: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "[Company Name]",
+    "url": "https://www.example.com",
+    "logo": "https://www.example.com/assets/images/logo.svg",
+    "sameAs": [
+      "https://www.facebook.com/[company]",
+      "https://www.twitter.com/[company]",
+      "https://www.linkedin.com/company/[company]"
+    ],
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+1-555-555-5555",
+      "contactType": "customer service",
+      "areaServed": "US"
+    }]
+  }
+  </script>
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Cookie Notice -->
+  <div id="cookie-notice" class="cookie-notice" role="dialog" aria-live="polite" aria-label="Cookie notice">
+    <div class="container">
+      <p>We use cookies to improve your experience. By continuing you agree to our use of cookies. <a href="/privacy">Privacy policy</a></p>
+      <div class="actions">
+        <button id="cookie-accept" class="btn btn-primary">Accept</button>
+        <button id="cookie-decline" class="btn btn-ghost">Decline</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="[Company Name]">
+        <!-- Inline SVG logo placeholder -->
+        <img src="assets/icons/logo.svg" alt="[Company Name] logo" class="logo" width="40" height="40">
+        <span class="brand-name">[Company Name]</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#newsletter" id="newsletter-open">Get Started</a>
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-label="Open menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <div class="drawer-inner">
+        <button id="mobile-drawer-close" class="drawer-close" aria-label="Close menu">×</button>
+        <nav class="drawer-nav">
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="drawer-cta">
+          <a href="contact.html" class="btn btn-primary">Talk to an expert</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main">
+    <!-- Hero -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">[Industry] • Designed for [Target Audience]</p>
+          <h1 class="hero-title">[Tagline]</h1>
+          <p class="lead">[Business Description] We craft delightful digital products and services that scale — from strategy and design to engineering and growth.</p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-primary">Start a Project</a>
+            <a href="#services" class="btn btn-outline">Our Services</a>
+          </div>
+
+          <div class="hero-stats" aria-hidden="true">
+            <div class="stat">
+              <strong>150+</strong>
+              <span>Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <strong>4.9/5</strong>
+              <span>Average Client Rating</span>
+            </div>
+            <div class="stat">
+              <strong>12x</strong>
+              <span>Average ROI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!-- Decorative SVG illustration (placeholder) -->
+          <img src="assets/images/hero-illustration.svg" alt="Illustration representing product and growth" loading="lazy" width="800" height="560">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section id="services" class="section services-preview">
+      <div class="container">
+        <div class="section-header">
+          <h2>What we do</h2>
+          <p class="muted">End-to-end [Industry] services tailored for [Target Audience].</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card service-card">
+            <div class="card-icon">
+              <img src="assets/icons/service-strategy.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Product Strategy</h3>
+            <p>Market-driven roadmaps, user research, and validated product decisions that reduce risk and accelerate time-to-value.</p>
+            <a href="services.html#strategy" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <img src="assets/icons/service-design.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>UX & Design</h3>
+            <p>Human-centered design, premium visual systems, and prototypes that convert visitors into customers.</p>
+            <a href="services.html#design" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <img src="assets/icons/service-engineering.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Engineering</h3>
+            <p>Scalable, secure, and maintainable web apps built with modern tooling and performance-first best practices.</p>
+            <a href="services.html#engineering" class="card-link">Learn more →</a>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon">
+              <img src="assets/icons/service-growth.svg" alt="" aria-hidden="true">
+            </div>
+            <h3>Growth & SEO</h3>
+            <p>Data-driven growth strategy, CRO, and SEO to help you capture and convert high-intent users.</p>
+            <a href="services.html#growth" class="card-link">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Platform-grade features</h2>
+          <p class="muted">Built for reliability, speed, and modern UX patterns.</p>
+        </div>
+
+        <ul class="features-grid">
+          <li>
+            <h4>Performance-first</h4>
+            <p>Optimized for Core Web Vitals, fast LCP, and low TTFB.</p>
+          </li>
+          <li>
+            <h4>Accessible</h4>
+            <p>WCAG-friendly markup, keyboard navigation, and screen reader support.</p>
+          </li>
+          <li>
+            <h4>Secure by design</h4>
+            <p>Industry best practices for authentication, data handling, and privacy.</p>
+          </li>
+          <li>
+            <h4>Scalable</h4>
+            <p>Cloud-native architectures with observability and CI/CD pipelines in mind.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section why-choose">
+      <div class="container two-col">
+        <div>
+          <h2>Why choose [Company Name]</h2>
+          <p>[Company Name] combines agency-level design with engineering rigor to deliver measurable business outcomes for [Target Audience].</p>
+
+          <ul class="benefits-list">
+            <li><strong>Dedicated teams.</strong> Cross-disciplinary teams aligned to your goals.</li>
+            <li><strong>Transparent delivery.</strong> Regular milestones, demos, and clear ROI tracking.</li>
+            <li><strong>Design systems.</strong> Reusable components that preserve brand and speed up development.</li>
+          </ul>
+
+          <a href="contact.html" class="btn btn-primary">Schedule a consultation</a>
+        </div>
+        <div class="glass-card">
+          <h3>Trusted outcomes</h3>
+          <p class="muted">We focus on measurable KPI improvements: conversions, retention, and engagement.</p>
+          <ul class="mini-stats">
+            <li><strong>+45%</strong><span>Conversion uplift</span></li>
+            <li><strong>+30%</strong><span>Faster time-to-market</span></li>
+            <li><strong>99.9%</strong><span>Uptime SLA</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="section portfolio-preview" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="portfolio-heading">Recent work</h2>
+          <p class="muted">A selection of projects showing impact and craft.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project">
+            <img src="assets/images/portfolio-1.jpg" alt="Project screenshot" loading="lazy">
+            <div class="project-info">
+              <h3>Project Aurora</h3>
+              <p>Scale-up onboarding redesign that increased signups by 68% in 90 days.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="assets/images/portfolio-2.jpg" alt="Project screenshot" loading="lazy">
+            <div class="project-info">
+              <h3>Atlas Platform</h3>
+              <p>End-to-end platform build with micro-frontends and robust CI/CD.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="assets/images/portfolio-3.jpg" alt="Project screenshot" loading="lazy">
+            <div class="project-info">
+              <h3>Nova eCommerce</h3>
+              <p>Performance overhaul resulting in 3x faster checkout completion.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="center">
+          <a href="portfolio.html" class="btn btn-outline">View full portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>Client stories</h2>
+          <p class="muted">Real feedback from customers we partnered with.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote>
+            <p>"[Company Name] helped us reframe our product strategy. The results were immediate — more signups and happier customers."</p>
+            <footer>— Alex R., CEO, Example Co.</footer>
+          </blockquote>
+
+          <blockquote>
+            <p>"Exceptional design and delivery. The team moved fast and thoughtfully."</p>
+            <footer>— Maya L., Head of Product, Startup Inc.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently asked questions</h2>
+          <p class="muted">Quick answers to common questions.</p>
+        </div>
+
+        <div class="faq-grid">
+          <details>
+            <summary>How long does a typical engagement take?</summary>
+            <p>Engagements vary by scope — discovery sprint (2–4 weeks), design & build (8–16 weeks), ongoing support as needed.</p>
+          </details>
+
+          <details>
+            <summary>Do you provide post-launch support?</summary>
+            <p>Yes — we offer maintenance, analytics monitoring, A/B testing, and growth retainers.</p>
+          </details>
+
+          <details>
+            <summary>Can you align with our internal engineering team?</summary>
+            <p>Absolutely — we prioritize documentation, pair programming, and smooth handoffs to product teams.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section final-cta">
+      <div class="container two-col">
+        <div>
+          <h2>Ready to build something remarkable?</h2>
+          <p class="muted">Schedule a free consultation and get a tailored plan for your goals.</p>
+          <a href="contact.html" class="btn btn-primary btn-giant">Let's talk</a>
+        </div>
+
+        <form class="newsletter" id="newsletter" aria-label="Newsletter signup">
+          <label for="newsletter-email" class="visually-hidden">Email</label>
+          <input type="email" id="newsletter-email" placeholder="Your work email" required>
+          <button class="btn btn-accent" type="submit">Subscribe</button>
+          <p class="muted small">We respect your privacy. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/icons/logo.svg" alt="[Company Name] logo" width="36" height="36">
+        <p class="muted">[Company Name] — [Tagline]</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <address class="contact">
+        <p>[Company Address]</p>
+        <p><a href="tel:+15555555555">+1 (555) 555-5555</a> · <a href="mailto:hello@example.com">hello@example.com</a></p>
+      </address>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="muted">© <span id="year"></span> [Company Name]. All rights reserved.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Twitter"><img src="assets/icons/social-twitter.svg" alt=""></a></li>
+        <li><a href="#" aria-label="LinkedIn"><img src="assets/icons/social-linkedin.svg" alt=""></a></li>
+        <li><a href="#" aria-label="Facebook"><img src="assets/icons/social-facebook.svg" alt=""></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
